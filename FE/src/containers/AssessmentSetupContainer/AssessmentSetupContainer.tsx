@@ -797,6 +797,8 @@ const AssessmentSetupContainer: React.FC = () => {
         </div>
       )}
 
+
+<div className="setup-sections-shell">
       {!isEditMode && (
         <section className="card upload-card">
           <div className="card-header source-documents-header">
@@ -956,7 +958,7 @@ const AssessmentSetupContainer: React.FC = () => {
         </div>
       </section>
       )}
-
+</div>
       {(ragUploadedDocId || ragFile) && (
         <GenerationPolicySelector
           value={generationPolicy}
@@ -967,6 +969,8 @@ const AssessmentSetupContainer: React.FC = () => {
       )}
 
       <section className="card details-card">
+
+        <div className="role-category-header">
         <div className="card-header">
           <h2>Assessment Details</h2>
         </div>
@@ -993,6 +997,7 @@ const AssessmentSetupContainer: React.FC = () => {
               Non-Tech
             </button>
           </div>
+        </div>
         </div>
 
         <RoleSkillPlaceholder

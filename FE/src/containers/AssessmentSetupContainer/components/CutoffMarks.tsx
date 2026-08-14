@@ -17,8 +17,12 @@ const CutoffMarks: React.FC<Props> = ({ value, onChange, disabled = false }) => 
 
   return (
     <div className="cutoff-container">
+       <div className="cutoff-container-box">
       <label className="cutoff-label">
         Cut-off Marks <span className="muted">(out of 100)</span>
+        <p className="cutoff-hint">
+        Candidates scoring below this value will not qualify.
+      </p>
         {disabled && <span className="muted" style={{ marginLeft: '8px', fontSize: '0.85em' }}>(Auto-adjusted by experience)</span>}
       </label>
 
@@ -32,10 +36,8 @@ const CutoffMarks: React.FC<Props> = ({ value, onChange, disabled = false }) => 
         disabled={disabled}
         style={{ opacity: disabled ? 0.6 : 1, cursor: disabled ? 'not-allowed' : 'text' }}
       />
-
-      <p className="cutoff-hint">
-        Candidates scoring below this value will not qualify.
-      </p>
+      </div>
+      
     </div>
   );
 };

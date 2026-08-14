@@ -92,7 +92,7 @@ const LoginContainer = () => {
         </Typography>
 
         <TextField
-          label="Email"
+          placeholder="Email"
           name="email"
           variant="outlined"
           fullWidth
@@ -102,7 +102,7 @@ const LoginContainer = () => {
         />
 
         <TextField
-          label="Password"
+          placeholder="Password"
           name="password"
           type="password"
           variant="outlined"

@@ -6,7 +6,7 @@
   --card: #ffffff;
   --muted: #6b7280;
   --text: #0f172a;
-  --primary: #2563EB;
+  --primary: #47d7ac;
   --border: #e6eefc;
   --shadow: 0 6px 18px rgba(16, 24, 40, 0.08);
 }
@@ -15,7 +15,7 @@
    PAGE WRAPPER
 ========================================= */
 .assessment-page {
-  padding: 28px;
+  padding: 12px;
   background: var(--bg);
   min-height: 100vh;
   box-sizing: border-box;
@@ -83,7 +83,7 @@
 }
 
 .question-source-card {
-  max-width: 560px;
+  flex: 1;
   padding: 18px 20px;
 }
 
@@ -180,6 +180,17 @@
   gap: 16px;
   margin-top: 16px;
 }
+
+.setup-sections-shell {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    
+    .source-document-card{
+      width: 100%;
+    }
+}
+
 
 .source-document-card {
   display: flex;

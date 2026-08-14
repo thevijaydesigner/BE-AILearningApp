@@ -1,38 +1,38 @@
 .admin-add-candidate {
-  padding: 32px;
+  padding: 12px;
   background: #f8f9fa;
-  min-height: 100vh;
 
   .candidate-container {
-    max-width: 600px;
     margin: 0 auto;
     background: white;
     border-radius: 12px;
-    padding: 40px;
+    padding: 10px 30px 30px;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
 
     h1 {
       font-size: 28px;
       font-weight: 600;
       color: #0f172a;
-      margin-bottom: 8px;
+      margin-bottom: 0px;
     }
 
     .subtitle {
       color: #64748b;
       font-size: 14px;
       margin-bottom: 32px;
+      margin-top: 0px;
     }
 
     .candidate-form {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
       gap: 24px;
 
       .form-group {
         display: flex;
         flex-direction: column;
         gap: 8px;
+        width: 48%;
 
         label {
           font-size: 14px;
@@ -52,8 +52,8 @@
 
           &:focus {
             outline: none;
-            border-color: #3b82f6;
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+            border-color: #47d7ac;
+            box-shadow: 0 0 0 3px rgba(71, 215, 172, 0.1);
           }
 
           &:hover:not(:focus) {
@@ -64,6 +64,18 @@
         textarea {
           resize: vertical;
           min-height: 80px;
+        }
+      }
+
+      .add-candidate-btn {
+        display: flex;
+        width: 100%;
+        button.submit-btn{
+          background: #47d7ac;
+          border-radius: 8px;
+          font-weight: 600;
+          color: #000000;
+          box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
         }
       }
 

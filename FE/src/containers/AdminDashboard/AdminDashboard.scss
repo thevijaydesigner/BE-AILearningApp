@@ -5,7 +5,7 @@
 .admin-dashboard {
   background: #f8f9fa;
   min-height: 100vh;
-  padding: 32px;
+  padding: 12px;
 }
 
 /* ===============================
@@ -14,11 +14,11 @@
 
 .dashboard-header {
   margin-bottom: 40px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #6B8DD6 100%);
+  background: #2f3966;
   background-size: 200% 200%;
   animation: gradientShift 8s ease infinite;
-  padding: 40px 48px;
-  border-radius: 24px;
+  padding: 24px;
+  border-radius: 14px;
   color: white;
   box-shadow: 
     0 4px 6px rgba(102, 126, 234, 0.1),
@@ -26,6 +26,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.1);
   position: relative;
   overflow: hidden;
+  flex-direction: column;
 
   @keyframes gradientShift {
     0%, 100% { background-position: 0% 50%; }
@@ -82,6 +83,7 @@
     align-items: center;
     position: relative;
     z-index: 1;
+   width: 100%;
 
     @media (max-width: 900px) {
       flex-direction: column;
@@ -91,7 +93,7 @@
   }
 
   .header-info {
-    flex: 1;
+    // flex: 1;
 
     .header-welcome {
       display: inline-block;
@@ -107,7 +109,7 @@
     }
 
     .page-title {
-      margin: 0 0 12px 0;
+      margin: 0 0 6px 0;
       font-size: 36px;
       font-weight: 800;
       line-height: 1.1;
@@ -133,7 +135,6 @@
   .header-actions {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
     gap: 16px;
 
     @media (max-width: 900px) {
@@ -144,7 +145,7 @@
 
   .header-action-buttons {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 12px;
     width: min(100%, 280px);
 
@@ -182,7 +183,7 @@
     justify-content: center;
     align-items: center;
     gap: 10px;
-    padding: 14px 28px;
+    padding: 12px 18px;
     width: 100%;
     background: white;
     color: #667eea;
@@ -284,12 +285,12 @@
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-bottom: 32px;
 
   @media (max-width: 1200px) {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   @media (max-width: 600px) {
@@ -298,15 +299,16 @@
 }
 
 .stat-card {
-  background: white;
+  background: white !important;
   border-radius: 16px;
-  padding: 24px;
+  padding: 16px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(0, 0, 0, 0.04);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: flex-start;
   gap: 16px;
 
   &::before {
@@ -423,14 +425,15 @@
   }
 
   .stat-icon-wrapper {
-    width: 56px;
-    height: 56px;
-    border-radius: 14px;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: #fff;
     transition: all 0.3s ease;
+    box-shadow: none !important;
 
     svg {
       stroke-width: 2;
@@ -452,9 +455,9 @@
     .stat-label {
       margin: 8px 0 0 0;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 500;
       color: #64748b;
-      text-transform: uppercase;
+      text-transform: capitalize;
       letter-spacing: 0.5px;
     }
   }
@@ -511,11 +514,16 @@
    =============================== */
 
 .filters-section {
-  display: flex;
-  gap: 16px;
-  margin-bottom: 32px;
-  align-items: center;
-  flex-wrap: wrap;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 0px;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #fff;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    border-radius: 12px 12px 0px 0px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 
   @media (max-width: 768px) {
     flex-direction: column;
@@ -529,15 +537,15 @@
   gap: 12px;
   background: white;
   padding: 12px 16px;
-  border: 2px solid #e2e8f0;
+  border: 1px solid #e2e8f0;
   border-radius: 8px;
   flex: 1;
   min-width: 250px;
   transition: all 0.2s ease;
 
   &:focus-within {
-    border-color: #3b82f6;
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: #47d7ac;
+    box-shadow: 0 0 0 3px rgba(71, 215, 172, 0.1);
   }
 
   .search-icon {
@@ -576,7 +584,7 @@
   gap: 6px;
   padding: 10px 16px;
   background: white;
-  border: 2px solid #e2e8f0;
+  border: 1px solid #47d7ac;
   border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
@@ -591,9 +599,9 @@
   }
 
   &.active {
-    background: #3b82f6;
-    border-color: #3b82f6;
-    color: white;
+    background: #47d7ac;
+    border-color: #47d7ac;
+    color: #000;
   }
 
   svg {
@@ -638,10 +646,11 @@
 
 .assessments-section {
   background: white;
-  border-radius: 12px;
+  border-radius: 0px 0px 12px 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   overflow: hidden;
   margin-bottom: 24px;
+  padding: 16px;
 }
 
 .assessments-table-wrapper {
@@ -671,8 +680,7 @@
   font-size: 14px;
 
   thead {
-    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
-    border-bottom: 2px solid #e2e8f0;
+    background: #eeeeee;
 
     th {
       padding: 14px 12px;
@@ -756,9 +764,9 @@
             .candidate-avatar {
               width: 34px;
               height: 34px;
-              border-radius: 8px;
-              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-              color: white;
+              border-radius: 50px;
+              background: #11173f;
+              color: #fff;
               display: flex;
               align-items: center;
               justify-content: center;
@@ -782,9 +790,9 @@
         &.col-role {
           .role-badge {
             display: inline-block;
-            background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
-            color: #3730a3;
-            padding: 5px 10px;
+            // background: #2a2243;
+            color: #000;
+            padding: 5px 3px;
             border-radius: 6px;
             font-weight: 600;
             font-size: 11px;
@@ -815,7 +823,6 @@
 
               // Core skills - green with star-like styling
               &.core {
-                background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
                 color: #065f46;
                 border: 1px solid #34d399;
                 box-shadow: 0 1px 2px rgba(16, 185, 129, 0.15);
@@ -996,8 +1003,8 @@
               border-radius: 6px;
               cursor: pointer;
               transition: all 0.2s ease;
-              color: #64748b;
-              background: transparent;
+              color: #000;
+              background: #47d7ac;
 
               &:disabled {
                 cursor: not-allowed;
@@ -1010,8 +1017,8 @@
 
               &.view {
                 &:hover {
-                  background: #dbeafe;
-                  color: #1e40af;
+                  background: rgb(71, 215, 172, 0.23);
+                  color: #000;
                   transform: scale(1.1);
                 }
               }
@@ -1025,6 +1032,8 @@
               }
 
               &.delete {
+                background: #cc0000;
+                color: #fff;
                 &:hover {
                   background: #fee2e2;
                   color: #dc2626;
@@ -1140,8 +1149,11 @@
   white-space: nowrap;
 
   &.btn-primary {
-    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-    color: white;
+    background: #47d7ac;
+    border-radius: 8px ;
+    font-weight: 600;
+    // background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #000000;
     box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
 
     &:hover {
@@ -1151,6 +1163,10 @@
 
     &:active {
       transform: translateY(0);
+    }
+
+    &.btn-view-learning-paths{
+      background: #fff;
     }
   }
 

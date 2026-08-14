@@ -170,10 +170,11 @@ const AdminAddCandidate = () => {
               Candidate added successfully!
             </div>
           )}
-
+        <div className="add-candidate-btn">
           <button type="submit" className="submit-btn" disabled={isSubmitting}>
             {isSubmitting ? "Adding..." : "Add Candidate"}
           </button>
+          </div>
         </form>
       </div>
     </div>

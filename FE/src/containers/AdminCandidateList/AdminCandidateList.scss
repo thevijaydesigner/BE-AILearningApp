@@ -29,16 +29,17 @@
   gap: 8px;
   border: 0;
   border-radius: 6px;
-  background: #1e40af;
-  color: white;
+  background: #47d7ac;
+  color: #000;
   font-size: 14px;
   font-weight: 600;
   padding: 10px 14px;
   cursor: pointer;
   transition: 0.2s ease;
+  border: 1px solid #47d7ac;
 
   &:hover:not(:disabled) {
-    background: #1d4ed8;
+    background: transparent;
   }
 
   &:disabled {
@@ -71,6 +72,10 @@
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   background: white;
+
+  &:focus-within{
+    border-color: #47d7ac;
+  }
 
   svg {
     flex: 0 0 auto;
@@ -180,7 +185,7 @@
   &:hover,
   &.active {
     background: #eff6ff;
-    color: #1d4ed8;
+    color: #000;
   }
 
   span {
@@ -203,24 +208,25 @@
   border-bottom: 1px solid #e2e8f0;
 
   h2 {
-    margin: 0 0 4px;
-    font-size: 22px;
+    margin: 0px;
+    font-size: 18px;
     font-weight: 700;
   }
 
   p {
     margin: 0;
     color: #64748b;
-    font-size: 14px;
+    font-size: 12px;
+    line-height: 1;
   }
 }
 
 .candidate-avatar {
-  width: 48px;
-  height: 48px;
-  flex: 0 0 48px;
-  border-radius: 8px;
-  background: #1e40af;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 50px;
+  background: #373a65;
   color: white;
   display: flex;
   align-items: center;
@@ -271,11 +277,11 @@
   }
 
   &.credential {
-    background: #fff7ed;
-    border-color: #fed7aa;
+    background: rgb(71, 215, 172, 0.12);
+    border-color: #47d7ac;
 
     svg {
-      color: #c2410c;
+      color: #47d7ac;
     }
   }
 }
@@ -287,15 +293,17 @@
   margin-top: 8px;
   border: 0;
   border-radius: 6px;
-  background: #ea580c;
-  color: white;
+  background: #111a41;
+  color: #fff;
   font-size: 12px;
   font-weight: 700;
   padding: 7px 10px;
   cursor: pointer;
+  border: 1px solid #111a41;
 
   &:hover {
-    background: #c2410c;
+    background: transparent;
+    color: #000;
   }
 }
 
@@ -391,7 +399,7 @@
   gap: 6px;
   border: 0;
   border-radius: 6px;
-  color: white;
+  color: #000;
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
@@ -409,11 +417,11 @@
 
 .add-skill-btn {
   justify-self: start;
-  background: #ea580c;
+  background: #47d7ac;
   padding: 7px 10px;
 
   &:hover {
-    background: #c2410c;
+    background: #47d7ac;
   }
 }
 

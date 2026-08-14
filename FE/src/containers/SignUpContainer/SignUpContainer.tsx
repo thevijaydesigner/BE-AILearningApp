@@ -23,7 +23,7 @@ const SignUpContainer = () => {
         <Typography className="subtitle">Join the universe</Typography>
 
         <TextField
-          label="Name"
+          placeholder="Name"
           name="name"
           variant="outlined"
           fullWidth
@@ -33,7 +33,7 @@ const SignUpContainer = () => {
         />
 
         <TextField
-          label="Email"
+          placeholder="Email"
           name="email"
           variant="outlined"
           fullWidth
@@ -43,7 +43,7 @@ const SignUpContainer = () => {
         />
 
         <TextField
-          label="Password"
+          placeholder="Password"
           name="password"
           type="password"
           variant="outlined"

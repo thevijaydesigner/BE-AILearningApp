@@ -25,6 +25,12 @@
   border-radius: 8px;
   border: 1px solid #ddd;
   font-size: 14px;
+  
+  &:focus {
+    outline: none;
+    border-color: #47d7ac;
+    box-shadow: 0 0 0 2px rgba(71, 215, 172, 0.25);
+  }
 }
 
 .questionnaire-summary {

@@ -35,7 +35,7 @@
   position: relative;
   overflow: hidden;
   white-space: nowrap;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.5px;
   min-height: 48px;
   min-width: 200px;
@@ -164,7 +164,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 12px;
+  padding: 14px 12px;
   background: #fff3cd;
   border: 1px solid #ffc107;
   border-radius: 6px;

@@ -1,11 +1,11 @@
 .admin-settings {
-  padding: 32px;
+  padding: 12px;
   background: #f8f9fa;
   min-height: 100vh;
 
   .settings-container {
-    max-width: 700px;
-    margin: 0 auto;
+    // max-width: 700px;
+    // margin: 0 auto;
 
     h1 {
       font-size: 28px;
@@ -79,7 +79,7 @@
             height: 0;
 
             &:checked + .toggle-slider {
-              background-color: #3b82f6;
+              background-color: #47d7ac;
 
               &::before {
                 transform: translateX(20px);
@@ -148,8 +148,8 @@
         transition: all 0.2s ease;
 
         &.save-btn {
-          background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
-          color: white;
+          background: #47d7ac;
+          color: #000;
 
           &:hover {
             transform: translateY(-2px);

@@ -23,8 +23,8 @@
   margin-bottom: 16px;
 
   &:hover {
-    border-color: #667eea;
-    color: #4f46e5;
+    border-color: #47d7ac;
+    color: #000;
   }
 }
 
@@ -40,7 +40,7 @@
   button {
     border: none;
     background: transparent;
-    color: #4f46e5;
+    color: #199b74;
     font-weight: 700;
     padding: 0;
     cursor: pointer;
@@ -78,7 +78,7 @@
   display: grid;
   place-items: center;
   color: #fff;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #110d2f;
   box-shadow: 0 12px 30px rgba(102, 126, 234, 0.24);
 
   svg {
@@ -123,8 +123,8 @@
   min-width: 42px;
   height: 42px;
   border-radius: 8px;
-  background: #eef2ff;
-  color: #4338ca;
+  background: rgb(71, 215, 172, 20%);
+  color: #000;
   font-weight: 800;
 }
 
@@ -185,8 +185,8 @@
   transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
 
   &:hover {
-    border-color: #667eea;
-    background: #f5f7ff;
+    border-color: #47d7ac;
+    background: #fff;
     transform: translateY(-1px);
   }
 }
@@ -198,8 +198,8 @@
   display: grid;
   place-items: center;
   flex: 0 0 auto;
-  background: #eef2ff;
-  color: #4338ca;
+  background: rgb(71, 215, 172, 20%);
+  color: #000;
   font-weight: 800;
 }
 

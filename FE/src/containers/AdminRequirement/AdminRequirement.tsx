@@ -756,6 +756,7 @@ const AdminRequirement: React.FC = () => {
             </button>
           </div>
         </div>
+        
 
         <RoleSkillPlaceholder
           role={role}

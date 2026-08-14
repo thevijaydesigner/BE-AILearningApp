@@ -2,6 +2,9 @@
 
 .signup-page {
   @include login.login-page-styles;
+    background-image: url('../src/assets/Login/login-fluidic-background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .signup-card {

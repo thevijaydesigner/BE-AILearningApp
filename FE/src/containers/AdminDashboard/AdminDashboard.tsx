@@ -288,6 +288,10 @@ const AdminDashboard: React.FC = () => {
           <div className="decoration-circle circle-2" />
           <div className="decoration-circle circle-3" />
         </div>
+        {/* <div className="header-date">
+              <FiCalendar size={16} />
+              <span>{new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</span>
+            </div> */}
         <div className="header-content">
           <div className="header-info">
             <span className="header-welcome">Welcome back 👋</span>
@@ -298,10 +302,7 @@ const AdminDashboard: React.FC = () => {
             </p>
           </div>
           <div className="header-actions">
-            <div className="header-date">
-              <FiCalendar size={16} />
-              <span>{new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</span>
-            </div>
+            
             <div className="header-action-buttons">
               <button
                 className="btn btn-primary btn-new-assessment"

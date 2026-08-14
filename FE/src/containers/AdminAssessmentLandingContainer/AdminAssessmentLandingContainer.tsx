@@ -1,5 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import "./AdminAssessmentLandingContainer.scss";
+import CandidateSpecific from "../../assets/Dashboard/candidate-specific.png";
+import RoleBased from "../../assets/Dashboard/role-based.png";
 
 const AdminAssessmentLandingContainer = () => {
   const navigate = useNavigate();
@@ -17,6 +19,13 @@ const AdminAssessmentLandingContainer = () => {
         <div className="features-wrapper">
           {/* Card 1 */}
           <div className="feature-box">
+            
+             <img
+            src={CandidateSpecific}
+            alt="Assessment Creation"
+            className="feature-box-icon"
+          />
+          
             <h2 className="box-title">Candidate-Specific Assessment</h2>
             <p className="box-desc">
               Create AI-powered assessments tailored to an individual candidate by analyzing their CV and the job description.
@@ -31,6 +40,13 @@ const AdminAssessmentLandingContainer = () => {
 
           {/* Card 2 */}
           <div className="feature-box">
+            
+             <img
+            src={RoleBased}
+            alt="Assessment Creation"
+            className="feature-box-icon"
+          />
+      
             <h2 className="box-title">Role-Based Assessment</h2>
             <p className="box-desc">
               Generate assessments based on job roles by defining requirements and providing a job description.
